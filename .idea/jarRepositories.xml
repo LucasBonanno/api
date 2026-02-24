@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="RemoteRepositoriesConfiguration">
+    <remote-repository>
+      <option name="id" value="veloe-maven-remote-public" />
+      <option name="name" value="Veloe Maven Remove Public" />
+      <option name="url" value="https://veloe.jfrog.io/artifactory/veloe-maven-remote-public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="alelo-azure-artifacts-maven-frota" />
+      <option name="name" value="Alelo Azure Artifactory Maven Frota" />
+      <option name="url" value="https://veloe.jfrog.io/artifactory/alelo-azure-artifacts-maven-frota/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="alelo-azure-artifacts-maven-public" />
+      <option name="name" value="Alelo Azure Artifactory Maven Public" />
+      <option name="url" value="https://veloe.jfrog.io/artifactory/alelo-azure-artifacts-maven-public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Central Repository" />
+      <option name="url" value="https://repo.maven.apache.org/maven2" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="maven-frota" />
+      <option name="name" value="maven-frota" />
+      <option name="url" value="https://pkgs.dev.azure.com/alelo/AleloAuto-2.0/_packaging/maven-frota/maven/v1" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="veloe-maven-local-release" />
+      <option name="name" value="Veloe Maven Local Release" />
+      <option name="url" value="https://veloe.jfrog.io/artifactory/veloe-maven-local-release/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Maven Central repository" />
+      <option name="url" value="https://repo1.maven.org/maven2" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss.community" />
+      <option name="name" value="JBoss Community repository" />
+      <option name="url" value="https://repository.jboss.org/nexus/content/repositories/public/" />
+    </remote-repository>
+  </component>
+</project>
